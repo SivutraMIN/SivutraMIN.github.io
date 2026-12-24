@@ -1,31 +1,135 @@
+@import url('https://googleapis.com');
+
 body {
-    margin:0;
+    margin:0px;
 }
 
-header {
-    background-color: black;
-    display: flex;
-    justify-content: space-evenly;
-    height: 10vh;
+#header {
+    font-family: 'Roboto', sans-serif;
+
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 10%;
+    margin:0px;
+}
+main {
+    margin:0px
+}
+
+#header, #footer, #top_hero_section {
+    background:#1F2937;
+    border: 1px solid grey;
+}
+
+#footer {
+    color:#F9FAF8;
+    height: 100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+#logo_text {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+#hero_section > h1 {
+    font-size: 48px;
+    font-weight:900;
+    color: #F9FAF8;
+    margin-top:0px;
+
+}
+
+#hero_section > p, #header_links {
+    font-size: 18px;
+    color: #E5E7EB;
+
+}
+
+#header_links {
+    display:flex;
+    justify-content: space-between;
+    gap: 16px;
 }
 
 
-#head_name > p {
-    color:white;
+
+button, #call_to_action {
+    background-color: #3882F6;
 }
 
-
-footer {
-    background-color: red;
-    height: 10vh;
+#call_to_action > p{
+    margin-top:0px;
 }
 
-#sec-projects {
+#information_heading {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+}
+
+#information_container {
     display: grid;
-    grid: 200px 200px 200px / 200px 200px 200px;
-    border: 2px solid yellow;
+    grid-template-columns: 300px 300px 300px 300px;
+    grid-template-rows: 300px;
+    place-content: space-between;
+    padding: 50px;
+    row-gap: 10px;
+
+
 }
 
-#sec-projects > div {
-    border: 2px solid red;
+#information_container > div {
+    border: 2px solid blue;
 }
+#information_container > div > div > h4{
+    text-align: center;
+}
+#information_container > div > img {
+    height: 200px;
+    width: 300px;
+    background: grey;
+}
+
+#quote {
+    margin-top:0px;
+    margin-bottom:0px;
+
+
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    text-align: center;
+    height: 400px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#top_hero_section {
+    display:flex;
+    justify-content:space-between;
+
+    padding: 16px 10%;
+
+}
+
+#hero_section {
+    width: 500px
+}
+
+#top_hero_section > img {
+    width:300px;
+    background:grey;
+}
+
+
+
